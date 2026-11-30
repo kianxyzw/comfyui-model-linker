@@ -1960,6 +1960,20 @@
 },
 {
 "repo_id": "Comfy-Org/Ming-Image",
+"path": "diffusion_models/ming_image_0.2_design_bf16.safetensors",
+"filename": "ming_image_0.2_design_bf16.safetensors",
+"size": 12309858664,
+"sha256": "a1c168101f77348673a22106e81c5e3247a14035c1ce4f90a166af394fcabb03"
+},
+{
+"repo_id": "Comfy-Org/Ming-Image",
+"path": "diffusion_models/ming_image_0.2_design_int8_convrot.safetensors",
+"filename": "ming_image_0.2_design_int8_convrot.safetensors",
+"size": 6175239953,
+"sha256": "40732a86d99e47df8decc99acdee45ee42fd5d7ea6d3c70d5b6d40ec999a55a1"
+},
+{
+"repo_id": "Comfy-Org/Ming-Image",
 "path": "text_encoders/ming_image_0.1_ling_mini_2.0_bf16.safetensors",
 "filename": "ming_image_0.1_ling_mini_2.0_bf16.safetensors",
 "size": 36677768245,
@@ -1992,6 +2006,20 @@
 "filename": "ming_image_0.1_ling_mini_2.0_w4a8.safetensors",
 "size": 12813574339,
 "sha256": "91de4cd0718bec1452b74ff3b0df0dfde280493dab384f0eb4007c18bf932ccd"
+},
+{
+"repo_id": "Comfy-Org/Ming-Image",
+"path": "text_encoders/ming_image_0.2_ling_mini_2.0_int8_convrot.safetensors",
+"filename": "ming_image_0.2_ling_mini_2.0_int8_convrot.safetensors",
+"size": 19507670525,
+"sha256": "ea4403f8b20a46585273e277ea3ce505e0b96469e0b6ff3e9884654691fd9310"
+},
+{
+"repo_id": "Comfy-Org/Ming-Image",
+"path": "text_encoders/ming_image_0.2_ling_mini_2.0_w4a8.safetensors",
+"filename": "ming_image_0.2_ling_mini_2.0_w4a8.safetensors",
+"size": 12813574339,
+"sha256": "568f398909e5333877f8eae6167f97550541b6b568cf130da7b6900083c20cb0"
 },
 {
 "repo_id": "Comfy-Org/Ming-Image",
@@ -3310,6 +3338,13 @@
 "sha256": "9b992a8f6142e6bad602ecc7bab1a56580483c2651824dd0ae64c346e08f60a5"
 },
 {
+"repo_id": "Comfy-Org/Qwen3.8-27B",
+"path": "text_encoders/qwen3.8_27b_wxa8_gptq.safetensors",
+"filename": "qwen3.8_27b_wxa8_gptq.safetensors",
+"size": 14615851532,
+"sha256": "8b40ffac5c80bd1d746d519e695f02caf9e4425a8d7980d3170a32312d1d4277"
+},
+{
 "repo_id": "Comfy-Org/RT-DETR",
 "path": "diffusion_models/rt_detr_v4-x-hgnet_fp16.safetensors",
 "filename": "rt_detr_v4-x-hgnet_fp16.safetensors",
@@ -3465,6 +3500,13 @@
 },
 {
 "repo_id": "Comfy-Org/SeedVR2",
+"path": "diffusion_models/seedvr2_3b_old_int8_convrot.safetensors",
+"filename": "seedvr2_3b_old_int8_convrot.safetensors",
+"size": 3458259704,
+"sha256": "d751bfc73b635b11369970d893cb0ce8532831b20ceedae619be0f1f8aa9fce4"
+},
+{
+"repo_id": "Comfy-Org/SeedVR2",
 "path": "diffusion_models/seedvr2_7b_fp16.safetensors",
 "filename": "seedvr2_7b_fp16.safetensors",
 "size": 16480583960,
@@ -3546,6 +3588,27 @@
 "filename": "seedvr2_ema_vae_fp16.safetensors",
 "size": 501324814,
 "sha256": "20678548f420d98d26f11442d3528f8b8c94e57ee046ef93dbb7633da8612ca1"
+},
+{
+"repo_id": "Comfy-Org/SenseNova-U1",
+"path": "checkpoints/sensenova_u1.6_8b_mot_bf16.safetensors",
+"filename": "sensenova_u1.6_8b_mot_bf16.safetensors",
+"size": 35065860024,
+"sha256": "196861c46c63b1461dfb132ec8010d79ac80fe28e729cc5cceab7a282bb6af88"
+},
+{
+"repo_id": "Comfy-Org/SenseNova-U1",
+"path": "checkpoints/sensenova_u1.6_8b_mot_int8_convrot.safetensors",
+"filename": "sensenova_u1.6_8b_mot_int8_convrot.safetensors",
+"size": 17628895236,
+"sha256": "f6e5dc3bfb2023c3d009a8134b8dea8481551afb21b4a03b0e40ce7c651b6f78"
+},
+{
+"repo_id": "Comfy-Org/SenseNova-U1",
+"path": "loras/sensenova_u1.6_8b_mot_8step_lora_bf16.safetensors",
+"filename": "sensenova_u1.6_8b_mot_8step_lora_bf16.safetensors",
+"size": 814855596,
+"sha256": "e37315e45125c53b3aeccaf99a58343409a0b7b344454a8978d29d993bb9b2c5"
 },
 {
 "repo_id": "Comfy-Org/T2I-Adapter",
@@ -6570,6 +6633,13 @@
 "filename": "minimax_h3_lynnreal_light_vae_int8_convrot.safetensors",
 "size": 2137493384,
 "sha256": "f11f8b9b96c9dd22b36bc6c18464b6929c207d247e6d865d90fe31588e58e7e2"
+},
+{
+"repo_id": "Kijai/MiniMax-H3-experimental",
+"path": "minimax_h3_mt_video_vae_int8_convrot.safetensors",
+"filename": "minimax_h3_mt_video_vae_int8_convrot.safetensors",
+"size": 2811065896,
+"sha256": "76b98fe3e0730541f18afbe38ebd698f06352e84f491acbadae1925674a8384b"
 },
 {
 "repo_id": "Kijai/MiniMax-H3-experimental",
