@@ -230,6 +230,34 @@
 "sha256": "a43e3dd84cbe84db76bd2015ef8f7034c9503c50d9b56fa2155803b69bd2f408"
 },
 {
+"repo_id": "Comfy-Org/BiRefNet-v2",
+"path": "background_removal/birefnet_v2_cod_bf16.safetensors",
+"filename": "birefnet_v2_cod_bf16.safetensors",
+"size": 624812706,
+"sha256": "ed154cac39f6b67e54da65934902d79d15c414bdd056cb57e03cae8bbc256842"
+},
+{
+"repo_id": "Comfy-Org/BiRefNet-v2",
+"path": "background_removal/birefnet_v2_dis5k_bf16.safetensors",
+"filename": "birefnet_v2_dis5k_bf16.safetensors",
+"size": 624812706,
+"sha256": "173c6334faa6e6622a08fbc7ecc69187ccf797323006be9cd51aae31d85a18e1"
+},
+{
+"repo_id": "Comfy-Org/BiRefNet-v2",
+"path": "background_removal/birefnet_v2_hrsod_bf16.safetensors",
+"filename": "birefnet_v2_hrsod_bf16.safetensors",
+"size": 624812706,
+"sha256": "4381665909516655f8c9c12b0182e044f0f24824a6a2ef0ec70ce34c8c6e0ee0"
+},
+{
+"repo_id": "Comfy-Org/BiRefNet-v2",
+"path": "background_removal/birefnet_v2_lite_dis5k_bf16.safetensors",
+"filename": "birefnet_v2_lite_dis5k_bf16.safetensors",
+"size": 70840762,
+"sha256": "a48ac78f2032585406560961102e9a217d424c80649ebc737a42d5c09dbc212a"
+},
+{
 "repo_id": "Comfy-Org/Boogu-Image",
 "path": "diffusion_models/boogu_image_base_bf16.safetensors",
 "filename": "boogu_image_base_bf16.safetensors",
@@ -508,6 +536,55 @@
 "filename": "depth_anything_3_small.safetensors",
 "size": 137254980,
 "sha256": "9c0a53d157c5b315d4c82908a43d93eeaa3a9ac3de9d15c2b4242ef46b5508ad"
+},
+{
+"repo_id": "Comfy-Org/Direct3D-v3",
+"path": "clip_vision/dino_v3_vit_h_bf16.safetensors",
+"filename": "dino_v3_vit_h_bf16.safetensors",
+"size": 1681247696,
+"sha256": "a29ef35101a16966972a0d50732a6f3a608ff7cfffb2afa9bbe9007cb842cc53"
+},
+{
+"repo_id": "Comfy-Org/Direct3D-v3",
+"path": "diffusion_models/direct3d_v3_1024_fp16.safetensors",
+"filename": "direct3d_v3_1024_fp16.safetensors",
+"size": 2494269890,
+"sha256": "99e9abea999a0d6f03345be62c991976b429360ae06a3a491239fb50de726be5"
+},
+{
+"repo_id": "Comfy-Org/Direct3D-v3",
+"path": "diffusion_models/direct3d_v3_1024_int8_convrot.safetensors",
+"filename": "direct3d_v3_1024_int8_convrot.safetensors",
+"size": 1345122006,
+"sha256": "752758941e4e81896107ed84ee15239de957f76171f9843095cf61aa3e7c843f"
+},
+{
+"repo_id": "Comfy-Org/Direct3D-v3",
+"path": "diffusion_models/direct3d_v3_1536_fp16.safetensors",
+"filename": "direct3d_v3_1536_fp16.safetensors",
+"size": 2494269890,
+"sha256": "c9a4c088ee971e7a1f2ddbbb3cf5bb78dcee6d25a2b15d299b626e2d6eb4e628"
+},
+{
+"repo_id": "Comfy-Org/Direct3D-v3",
+"path": "diffusion_models/direct3d_v3_1536_int8_convrot.safetensors",
+"filename": "direct3d_v3_1536_int8_convrot.safetensors",
+"size": 1345122006,
+"sha256": "73d1f6f01545bee7bf3cfe6d2306fff0db1da9aba85bd2d3dfe5032c9bcd96da"
+},
+{
+"repo_id": "Comfy-Org/Direct3D-v3",
+"path": "diffusion_models/direct3d_v3_512_fp16.safetensors",
+"filename": "direct3d_v3_512_fp16.safetensors",
+"size": 2494269890,
+"sha256": "a6f1937068bd5f151f895ff673f895f1c857b011003d1af9dda12665b009decd"
+},
+{
+"repo_id": "Comfy-Org/Direct3D-v3",
+"path": "diffusion_models/direct3d_v3_512_int8_convrot.safetensors",
+"filename": "direct3d_v3_512_int8_convrot.safetensors",
+"size": 1345122006,
+"sha256": "aa727f40221e619ba06b5e31b3ed76e2b26f20667dbb5fc1087a1086cc50190c"
 },
 {
 "repo_id": "Comfy-Org/ERNIE-Image",
@@ -1974,6 +2051,20 @@
 },
 {
 "repo_id": "Comfy-Org/Ming-Image",
+"path": "diffusion_models/ming_image_0.2_design_layer_bf16.safetensors",
+"filename": "ming_image_0.2_design_layer_bf16.safetensors",
+"size": 12309874192,
+"sha256": "bc34dde58843b8c43e2969b79ce6178a4c21472494a05db6912dfc252b381113"
+},
+{
+"repo_id": "Comfy-Org/Ming-Image",
+"path": "diffusion_models/ming_image_0.2_design_layer_int8_convrot.safetensors",
+"filename": "ming_image_0.2_design_layer_int8_convrot.safetensors",
+"size": 6175255481,
+"sha256": "b5fab38660e0350634a199a04f39b019ec5fe0d134b60934a3541bf28dd5b86f"
+},
+{
+"repo_id": "Comfy-Org/Ming-Image",
 "path": "text_encoders/ming_image_0.1_ling_mini_2.0_bf16.safetensors",
 "filename": "ming_image_0.1_ling_mini_2.0_bf16.safetensors",
 "size": 36677768245,
@@ -2013,6 +2104,27 @@
 "filename": "ming_image_0.2_ling_mini_2.0_int8_convrot.safetensors",
 "size": 19507670525,
 "sha256": "ea4403f8b20a46585273e277ea3ce505e0b96469e0b6ff3e9884654691fd9310"
+},
+{
+"repo_id": "Comfy-Org/Ming-Image",
+"path": "text_encoders/ming_image_0.2_ling_mini_2.0_layer_bf16.safetensors",
+"filename": "ming_image_0.2_ling_mini_2.0_layer_bf16.safetensors",
+"size": 36677768245,
+"sha256": "8abba0b3525ee78c01cd04c9158f2d0266128ca13e1830d0c4e3f56e7d1c8559"
+},
+{
+"repo_id": "Comfy-Org/Ming-Image",
+"path": "text_encoders/ming_image_0.2_ling_mini_2.0_layer_int8_convrot.safetensors",
+"filename": "ming_image_0.2_ling_mini_2.0_layer_int8_convrot.safetensors",
+"size": 19507670525,
+"sha256": "7fa50b3b2eafc0013a0d5eeade692007f841218c751893c0944f9f318253edca"
+},
+{
+"repo_id": "Comfy-Org/Ming-Image",
+"path": "text_encoders/ming_image_0.2_ling_mini_2.0_layer_w4a8.safetensors",
+"filename": "ming_image_0.2_ling_mini_2.0_layer_w4a8.safetensors",
+"size": 12813574339,
+"sha256": "9a150919e3066f65d6612a46c501980c7c248e80f1c08859030fec9092e436f6"
 },
 {
 "repo_id": "Comfy-Org/Ming-Image",
@@ -6759,6 +6871,20 @@
 "filename": "minimax_h3_taomate_3step_lora_avg_rank_19_bf16.safetensors",
 "size": 181697688,
 "sha256": "de9663d974a884b477556748239c6f28239f7ca1825be270f98f023ff5dab6a7"
+},
+{
+"repo_id": "Kijai/MiniMax-H3_comfy",
+"path": "loras/pi-H3/minimax_pi_h3_1_5_2step_fl2va_pruned_rank_64_fp16.safetensors",
+"filename": "minimax_pi_h3_1_5_2step_fl2va_pruned_rank_64_fp16.safetensors",
+"size": 582380600,
+"sha256": "3dcc37087a1c28d4e6f5d90a50c65fcc413dbaff8d4395dfa0178935a406ba1e"
+},
+{
+"repo_id": "Kijai/MiniMax-H3_comfy",
+"path": "loras/pi-H3/minimax_pi_h3_1_5_4step_fl2va_pruned_rank_64_fp16.safetensors",
+"filename": "minimax_pi_h3_1_5_4step_fl2va_pruned_rank_64_fp16.safetensors",
+"size": 582380624,
+"sha256": "006f59cc049730722ef74126f109724d33680a48eea20963d5e5f686873c2ae7"
 },
 {
 "repo_id": "Kijai/MiniMax-H3_comfy",
