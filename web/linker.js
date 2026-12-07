@@ -8,7 +8,7 @@
 // These paths are relative to the ComfyUI web directory
 import { app } from "../../../scripts/app.js";
 import { api } from "../../../scripts/api.js";
-import { $el, ComfyDialog } from "../../../scripts/ui.js";
+const { $el, ComfyDialog } = window.comfyAPI.ui;
 
 /**
  * Escape a value for interpolation into innerHTML, as element text or
@@ -3472,9 +3472,9 @@ class ModelLinker {
 
         // Try to use new ComfyUI button system (like ComfyUI Manager does)
         try {
-            // Dynamic imports for ComfyUI's button components
-            const { ComfyButtonGroup } = await import("../../../scripts/ui/components/buttonGroup.js");
-            const { ComfyButton } = await import("../../../scripts/ui/components/button.js");
+            // Throws if missing (older frontends), falling through to the floating button
+            const { ComfyButtonGroup } = window.comfyAPI.buttonGroup;
+            const { ComfyButton } = window.comfyAPI.button;
 
             // Create button group with Model Linker button
             this.buttonGroup = new ComfyButtonGroup(
