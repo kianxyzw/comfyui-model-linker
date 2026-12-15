@@ -6,6 +6,13 @@
 ],
 "files": [
 {
+"repo_id": "Comfy-Org/ACE-Music-V1-Flash",
+"path": "checkpoints/ace_music_v1_flash_int8_convrot.safetensors",
+"filename": "ace_music_v1_flash_int8_convrot.safetensors",
+"size": 6916029163,
+"sha256": "488199ccb20e60b094a89b4f0a1e3a1d490a474e82eafe81ccb7c8baaa7fa71f"
+},
+{
 "repo_id": "Comfy-Org/ACE-Step",
 "path": "all_in_one/ace_step_v1_3.5b.safetensors",
 "filename": "ace_step_v1_3.5b.safetensors",
@@ -543,6 +550,48 @@
 "filename": "dino_v3_vit_h_bf16.safetensors",
 "size": 1681247696,
 "sha256": "a29ef35101a16966972a0d50732a6f3a608ff7cfffb2afa9bbe9007cb842cc53"
+},
+{
+"repo_id": "Comfy-Org/Direct3D-v3",
+"path": "diffusion_models/direct3d_v3_1.1_1024_bf16.safetensors",
+"filename": "direct3d_v3_1.1_1024_bf16.safetensors",
+"size": 3041896250,
+"sha256": "be7c985be1f7634f482ed81cc832bc8cba8efd734e5c450b5804cbfe835c142f"
+},
+{
+"repo_id": "Comfy-Org/Direct3D-v3",
+"path": "diffusion_models/direct3d_v3_1.1_1024_int8_convrot.safetensors",
+"filename": "direct3d_v3_1.1_1024_int8_convrot.safetensors",
+"size": 1581910690,
+"sha256": "036d920e714c7c55ccaa5a7562db935e2c312ee7f48babaf8f9061a1834a8c67"
+},
+{
+"repo_id": "Comfy-Org/Direct3D-v3",
+"path": "diffusion_models/direct3d_v3_1.1_1536_bf16.safetensors",
+"filename": "direct3d_v3_1.1_1536_bf16.safetensors",
+"size": 3041896250,
+"sha256": "5219c9d9f03b9212246c7683da1ea77cb679d340fc9f152329c42b698baae094"
+},
+{
+"repo_id": "Comfy-Org/Direct3D-v3",
+"path": "diffusion_models/direct3d_v3_1.1_1536_int8_convrot.safetensors",
+"filename": "direct3d_v3_1.1_1536_int8_convrot.safetensors",
+"size": 1581910690,
+"sha256": "853a054c692a508abd464b697714b8611f87204da193999d52beedaf8654b9ab"
+},
+{
+"repo_id": "Comfy-Org/Direct3D-v3",
+"path": "diffusion_models/direct3d_v3_1.1_512_bf16.safetensors",
+"filename": "direct3d_v3_1.1_512_bf16.safetensors",
+"size": 3041896250,
+"sha256": "3a68b77e940f4a682e91f7ae588cfd82e51d9fcd9311c81bac0a5dffe4f185d4"
+},
+{
+"repo_id": "Comfy-Org/Direct3D-v3",
+"path": "diffusion_models/direct3d_v3_1.1_512_int8_convrot.safetensors",
+"filename": "direct3d_v3_1.1_512_int8_convrot.safetensors",
+"size": 1581910690,
+"sha256": "97cd9133a051fe0b0d1035afac370ffaf572f5ec421a7f4a25c1c2fa2fa86f1f"
 },
 {
 "repo_id": "Comfy-Org/Direct3D-v3",
@@ -2429,6 +2478,13 @@
 },
 {
 "repo_id": "Comfy-Org/MiniMax-H3-Image",
+"path": "diffusion_models/minimax_h3_image_pruned_nvfp4.safetensors",
+"filename": "minimax_h3_image_pruned_nvfp4.safetensors",
+"size": 12537595250,
+"sha256": "62006e3974873e34e6f80f8fffad67e28843afe9d62a2aa93403bbf530797506"
+},
+{
+"repo_id": "Comfy-Org/MiniMax-H3-Image",
 "path": "diffusion_models/minimax_h3_image_pruned_w4a8.safetensors",
 "filename": "minimax_h3_image_pruned_w4a8.safetensors",
 "size": 12549794530,
@@ -2671,6 +2727,13 @@
 "filename": "ovis_2.5.safetensors",
 "size": 5140950080,
 "sha256": "f453ee5e7a25cb23cf2adf7aae3e5b405f22097cb67f2cfcca029688cb3f740d"
+},
+{
+"repo_id": "Comfy-Org/PAN2",
+"path": "diffusion_models/fastpan2_int8_convrot.safetensors",
+"filename": "fastpan2_int8_convrot.safetensors",
+"size": 27466522060,
+"sha256": "885b5f00a06b9489a0a6a9de75b0809772e1103a311bbccb6452b27dc64437f2"
 },
 {
 "repo_id": "Comfy-Org/PAN2",
@@ -3408,6 +3471,13 @@
 "sha256": "7754425e55e7bea2bfde4dde59a4cc236cb44e5ee9c215ea66ef8d47012824eb"
 },
 {
+"repo_id": "Comfy-Org/Qwen3-VL",
+"path": "text_encoders/qwen3vl_8b_w6a8.safetensors",
+"filename": "qwen3vl_8b_w6a8.safetensors",
+"size": 7831446552,
+"sha256": "de7d4602ddf990b92f4b581078ed05a26552416302658725317c65ef82b7ed80"
+},
+{
 "repo_id": "Comfy-Org/Qwen3.5",
 "path": "text_encoders/qwen3.5_2b_bf16.safetensors",
 "filename": "qwen3.5_2b_bf16.safetensors",
@@ -3700,6 +3770,13 @@
 "filename": "seedvr2_ema_vae_fp16.safetensors",
 "size": 501324814,
 "sha256": "20678548f420d98d26f11442d3528f8b8c94e57ee046ef93dbb7633da8612ca1"
+},
+{
+"repo_id": "Comfy-Org/SenseNova-Realita",
+"path": "diffusion_models/minimax_h3_sensenova_realita_v1_pruned_int8_convrot.safetensors",
+"filename": "minimax_h3_sensenova_realita_v1_pruned_int8_convrot.safetensors",
+"size": 20970387212,
+"sha256": "98abf2489c2b8ec98592bf93378e885cdb255dfdb3d2b7dea45e70bdcb5bb8f7"
 },
 {
 "repo_id": "Comfy-Org/SenseNova-U1",
