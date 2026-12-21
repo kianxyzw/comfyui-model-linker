@@ -447,6 +447,90 @@
 "sha256": "086e11d033ccd7470e67fa80e00a29902df2868cc84e16df0b48853be3a8672a"
 },
 {
+"repo_id": "Comfy-Org/Comfy-Tatami",
+"path": "diffusion_models/qwen_image_edit_2509_int8_convrot.safetensors",
+"filename": "qwen_image_edit_2509_int8_convrot.safetensors",
+"size": 20499083752,
+"sha256": "638402843782296122f42f2ff557a63a9535c4fbc3f6978308042c8d0f4012b4"
+},
+{
+"repo_id": "Comfy-Org/Comfy-Tatami",
+"path": "embeddings/marigold_v2_albedo_conditioning.safetensors",
+"filename": "marigold_v2_albedo_conditioning.safetensors",
+"size": 2573432,
+"sha256": "f3d70cc7d4d37743e3f4da197b97a2d2847a8a172a50f86112642ecfa99834fd"
+},
+{
+"repo_id": "Comfy-Org/Comfy-Tatami",
+"path": "embeddings/marigold_v2_depth_conditioning.safetensors",
+"filename": "marigold_v2_depth_conditioning.safetensors",
+"size": 2422904,
+"sha256": "9f5c00a2df993136c541cdbc37bcfb81ab1ba81adaec25bfb9cbfff81edd7c9c"
+},
+{
+"repo_id": "Comfy-Org/Comfy-Tatami",
+"path": "embeddings/marigold_v2_normals_conditioning.safetensors",
+"filename": "marigold_v2_normals_conditioning.safetensors",
+"size": 2537592,
+"sha256": "a0f82526b471482dfb2c2403aa63582f7732241d706f1f5b0daeda88762eeb5f"
+},
+{
+"repo_id": "Comfy-Org/Comfy-Tatami",
+"path": "loras/comfy_tatami_ao.safetensors",
+"filename": "comfy_tatami_ao.safetensors",
+"size": 1703764632,
+"sha256": "42da1fdc5b1a8532a60c9558a0e2276f78362e2576257588ea64e30f27b98b5c"
+},
+{
+"repo_id": "Comfy-Org/Comfy-Tatami",
+"path": "loras/comfy_tatami_basecolor.safetensors",
+"filename": "comfy_tatami_basecolor.safetensors",
+"size": 1703764632,
+"sha256": "fb97e312b490a2e073da00caaa06e5d188870d07ca9525c8b793ffd75b84696b"
+},
+{
+"repo_id": "Comfy-Org/Comfy-Tatami",
+"path": "loras/comfy_tatami_height.safetensors",
+"filename": "comfy_tatami_height.safetensors",
+"size": 1703764632,
+"sha256": "f609663cd0172cd1a3afdaa8298edde8880d8eaad81603a9cf468bc917a3005d"
+},
+{
+"repo_id": "Comfy-Org/Comfy-Tatami",
+"path": "loras/comfy_tatami_normal.safetensors",
+"filename": "comfy_tatami_normal.safetensors",
+"size": 1703764632,
+"sha256": "abf70eb210157341aa0fb68da64f84e589fa51c8a7b2e23bab519998f5e60a67"
+},
+{
+"repo_id": "Comfy-Org/Comfy-Tatami",
+"path": "loras/comfy_tatami_roughness.safetensors",
+"filename": "comfy_tatami_roughness.safetensors",
+"size": 1703764632,
+"sha256": "f77284ce4e47e8c75f8514667d76ff1974cde3435673188e3930834587c0beaa"
+},
+{
+"repo_id": "Comfy-Org/Comfy-Tatami",
+"path": "vae/marigold_v2_albedo_vae.safetensors",
+"filename": "marigold_v2_albedo_vae.safetensors",
+"size": 253806278,
+"sha256": "91524d3ecafcbb25ceea3d7a76b09581eb27664fb1ba09996db3da2b1f91563f"
+},
+{
+"repo_id": "Comfy-Org/Comfy-Tatami",
+"path": "vae/marigold_v2_depth_log_stage2_vae.safetensors",
+"filename": "marigold_v2_depth_log_stage2_vae.safetensors",
+"size": 253806278,
+"sha256": "0c1a95f7410678a93b59ba42b3a069f50b54ff9f6e35525699eb8fcd63ce332c"
+},
+{
+"repo_id": "Comfy-Org/Comfy-Tatami",
+"path": "vae/marigold_v2_normals_vae.safetensors",
+"filename": "marigold_v2_normals_vae.safetensors",
+"size": 253806278,
+"sha256": "66db6213a47b53e8835df48c9977f06cd74c9a973c6f0ac4d65a725de03add71"
+},
+{
 "repo_id": "Comfy-Org/Cosmos-Predict2",
 "path": "cosmos_predict2_14B_t2i.safetensors",
 "filename": "cosmos_predict2_14B_t2i.safetensors",
@@ -3798,6 +3882,13 @@
 "filename": "sensenova_u1.6_8b_mot_8step_lora_bf16.safetensors",
 "size": 814855596,
 "sha256": "e37315e45125c53b3aeccaf99a58343409a0b7b344454a8978d29d993bb9b2c5"
+},
+{
+"repo_id": "Comfy-Org/SenseNova-U1",
+"path": "text_encoders/qwen3.5_9b_sensenova_u1.6_pe_t2i_int8_convrot.safetensors",
+"filename": "qwen3.5_9b_sensenova_u1.6_pe_t2i_int8_convrot.safetensors",
+"size": 9762447652,
+"sha256": "f346be992f0a839a3181ef36086f1be552c8630a0fc8d3b52a0a86a4d1d13401"
 },
 {
 "repo_id": "Comfy-Org/T2I-Adapter",
