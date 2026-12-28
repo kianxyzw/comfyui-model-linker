@@ -2429,6 +2429,13 @@
 },
 {
 "repo_id": "Comfy-Org/MiniMax-H3",
+"path": "latent_upscale_models/minimax_h3_latent_upscaler_3d_v1_bf16.safetensors",
+"filename": "minimax_h3_latent_upscaler_3d_v1_bf16.safetensors",
+"size": 690592992,
+"sha256": "4f57821f5837f32f7142b67d815606dbd7550f194e5c769f7d6c3f83b146a5e6"
+},
+{
+"repo_id": "Comfy-Org/MiniMax-H3",
 "path": "loras/minimax_h3_fl2v_turbo_4step_v1.0_768p_comfyui_bf16.safetensors",
 "filename": "minimax_h3_fl2v_turbo_4step_v1.0_768p_comfyui_bf16.safetensors",
 "size": 1956192992,
@@ -3707,6 +3714,62 @@
 "filename": "wan2.1_SCAIL_2_relight_lora_bf16.safetensors",
 "size": 1226936552,
 "sha256": "538056c306179bb82e88f8e965609e7ebf99fbf2caa8b9e49db6a718974c3d7b"
+},
+{
+"repo_id": "Comfy-Org/SDForcer",
+"path": "diffusion_models/qwen_image_2.1_int8_convrot.safetensors",
+"filename": "qwen_image_2.1_int8_convrot.safetensors",
+"size": 7256783064,
+"sha256": "cb74113cb03faecd79611b01fd7fd642f0aa60d6f0b95086abee214d75eaa57d"
+},
+{
+"repo_id": "Comfy-Org/SDForcer",
+"path": "diffusion_models/sdforcer_bf16.safetensors",
+"filename": "sdforcer_bf16.safetensors",
+"size": 11018585912,
+"sha256": "6fb0a37c45204e9b09650dcfdd5863d667c372ac08caaaab14b0bd248af841d0"
+},
+{
+"repo_id": "Comfy-Org/SDForcer",
+"path": "diffusion_models/sdforcer_int8_convrot.safetensors",
+"filename": "sdforcer_int8_convrot.safetensors",
+"size": 5698002264,
+"sha256": "d7516d86018339fae081e37b5f5cf78b76e5950373449d7e33e06c6c697e7659"
+},
+{
+"repo_id": "Comfy-Org/SDForcer",
+"path": "loras/supratex_material_lora.safetensors",
+"filename": "supratex_material_lora.safetensors",
+"size": 134254736,
+"sha256": "840f3aa7147489b12d5e70de8c94a9247300cd7685bc54fda0b5ea836b7d7489"
+},
+{
+"repo_id": "Comfy-Org/SDForcer",
+"path": "text_encoders/qwen3vl_8b_int8_convrot.safetensors",
+"filename": "qwen3vl_8b_int8_convrot.safetensors",
+"size": 9350798360,
+"sha256": "8bfd0f6e12abf2d2d697ecc888e5e90b0d6741d6708f05799f53afa560452e8f"
+},
+{
+"repo_id": "Comfy-Org/SDForcer",
+"path": "vae/qwen_image_2.1_vae_bf16.safetensors",
+"filename": "qwen_image_2.1_vae_bf16.safetensors",
+"size": 675509688,
+"sha256": "bb21f7473051e1ac368515dd3f2e15cd44d7a11748ee8823e1ddca3e4876b7c9"
+},
+{
+"repo_id": "Comfy-Org/SDForcer",
+"path": "vae/sdforcer_shape_vae_fp16.safetensors",
+"filename": "sdforcer_shape_vae_fp16.safetensors",
+"size": 1097045320,
+"sha256": "cb298acaf2cea9ea409be6661e489499374ee362306ce2b315a464d37f4581d1"
+},
+{
+"repo_id": "Comfy-Org/SDForcer",
+"path": "vae/trellis_2_texture_vae_encdec_bf16.safetensors",
+"filename": "trellis_2_texture_vae_encdec_bf16.safetensors",
+"size": 1657261852,
+"sha256": "64d228d6209b4cda54b7d5474ba889981d7dcf4618092fedc8b71569d2f0dd50"
 },
 {
 "repo_id": "Comfy-Org/SDPose",
